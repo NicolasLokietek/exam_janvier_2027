@@ -5,7 +5,7 @@ export function isTask(data: unknown): data is Task {
         // data is an object and not null
         data && typeof data === 'object' &&
         // data.id is undefined or a number
-        ((data as Task).id === undefined || typeof (data as Task).id == 'number') &&
+        ((data as Task).id === undefined || typeof (data as Task).id === 'number') &&
         // data has 'title' and 'completed' properties of correct types
         'title' in data &&
         'completed' in data &&
