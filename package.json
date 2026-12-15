@@ -10,7 +10,9 @@
     "test": "jest",
     "test:coverage": "jest --coverage",
     "test:debug": "jest --detectOpenHandles",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "format:check": "prettier . --check",
+    "format": "prettier . --write"
   },
   "keywords": [],
   "author": "",
@@ -29,6 +31,7 @@
     "eslint": "^9.39.5",
     "globals": "^16.5.0",
     "jest": "^30.5.2",
+    "prettier": "3.10.3",
     "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
