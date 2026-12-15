@@ -9,7 +9,8 @@
     "dev": "ts-node-dev --respawn src src/index.ts",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "test:debug": "jest --detectOpenHandles"
+    "test:debug": "jest --detectOpenHandles",
+    "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
