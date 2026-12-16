@@ -10,7 +10,7 @@ app.use(express.json());
 
 app.use(express.json());
 app.use('/tasks', tasksController);
-app.use("/foos", foosController)
+app.use('/foos', foosController);
 
 app.get('/', (_req, res) => {
   res.send('Hello TypeScript + Express GEEENIAAAAALLLLL!');
